@@ -27,3 +27,7 @@ trust.json
 # Downloads and system files
 *.pkg
 .DS_Store
+
+# Additional files
+report.md
+plan-for-task2.txt
